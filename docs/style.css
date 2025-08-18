@@ -1,0 +1,73 @@
+
+/* style.css */
+
+:root {
+  --pink: #e91e63;
+  --pink-light: #f8bbd0;
+  --dark: #111111;
+  --light: #f9f9f9;
+}
+
+body {
+  background-color: var(--dark);
+  color: var(--light);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--pink);
+}
+
+.section-title {
+  color: var(--pink);
+  font-weight: 600;
+}
+
+.card {
+  background-color: #1c1c1c;
+  border: 1px solid var(--pink);
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(233, 30, 99, 0.4);
+}
+
+.text-pink {
+  color: var(--pink);
+}
+
+.bg-pink {
+  background-color: var(--pink) !important;
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border: 4px solid var(--pink);
+  box-shadow: 0 0 15px rgba(233, 30, 99, 0.5);
+}
+
+footer {
+  color: var(--pink-light);
+}
+
+.btn-dark {
+  background-color: var(--pink);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-dark:hover {
+  background-color: #ad1457;
+}
+
+.badge.bg-pink {
+  background-color: var(--pink) !important;
+  color: #fff !important;
+}
